@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://github.com/artsbyankit/BandwidthGoblin-RS/releases/latest"><b>Download</b></a> ·
   <a href="STATUS.md"><b>What works and what doesn't yet</b></a> ·
+  <a href="ROADMAP.md">What comes next</a> ·
   <a href="#install">Install</a> ·
   <a href="#credits">Credits</a>
 </p>

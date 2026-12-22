@@ -2,6 +2,8 @@
 
 As of version 0.1.0 (22 December 2026). "Works" means it was run for real on a Mac, not only in the automatic tests.
 
+What comes next is in the [plan](ROADMAP.md).
+
 ✅ works · 🟡 partly, or not fully tested · ❌ not working or not built
 
 If you try something marked 🟡, please [say how it went](https://github.com/artsbyankit/BandwidthGoblin-RS/issues).
