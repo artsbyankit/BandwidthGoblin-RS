@@ -174,16 +174,6 @@ Things already seen or strongly suspected.
 - Make THIRD-PARTY-LICENSES.txt automatically with each release.
 - Update STATUS.md in the same change that alters what works.
 
-## Decisions only the owner can make
-
-| Question | Needed for | Suggestion |
-| --- | --- | --- |
-| Pay for Apple's yearly developer account? | 5.1, 4.7 | Yes, once a few people use it |
-| Pay for the Chrome store, and open a Firefox account? | 4.1 | Yes, after 1.4 passes |
-| May the extension pass on a signed-in download's session, if the user turns it on? | 4.5 | Leave it out for now |
-| What happens to the Electron edition once this one has caught up? | 1.0 | Keep it, fixes only |
-| Android before or after 1.0? | 9.1 | After |
-
 ## What to do first
 
 1. Items 1.1 to 1.4: they decide what else is urgent.
