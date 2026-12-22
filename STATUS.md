@@ -55,6 +55,6 @@ If you try something marked 🟡, please [say how it went](https://github.com/ar
 | --- | --- | --- |
 | Mac, Intel | ✅ | the version used every day |
 | Mac, Apple silicon | 🟡 | same code, not tried on one |
-| Windows 10 and 11 | 🟡 | new, not tried by hand |
-| Linux | 🟡 | new, not tried by hand |
+| Windows 10 and 11 | 🟡 | builds and passes its tests; not tried by hand |
+| Linux | 🟡 | builds and passes its tests; not tried by hand |
 | Android, iPhone | ❌ | not built |
